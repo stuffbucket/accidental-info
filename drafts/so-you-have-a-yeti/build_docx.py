@@ -662,6 +662,8 @@ def entry(doc, i, e):
         [text_cell("What", 6.8, bold=True), text_cell(G.bold_first(e["what"]), 7.6)],
         [text_cell("So what", 6.8, bold=True), text_cell(G.bold_first(e["sowhat"]), 7.6)],
     ])
+    if e.get("pyramid"):
+        diagram(doc, PDF, *G.figure_box(i))
     if e["marks_grey"]:  # as the PDF's marks_grid(): three columns, each label over its short answer
         def mark(l, s, d):
             return lambda p: (rich(p, l, 6.8, GREY, bold=True), p.add_run().add_break(),
@@ -861,6 +863,8 @@ def build(pdf_path, out):
     doc = Document()
     setup(doc)
     pdf = pdfium.PdfDocument(pdf_path)
+    global PDF
+    PDF = pdf  # entries with a pyramid place it from the built PDF
 
     page_cover(doc)
     ruled_footer(doc.sections[0], f"{C.COVER_FOOTER} · Version {C.VERSION}")

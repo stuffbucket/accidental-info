@@ -207,6 +207,22 @@ if any(s.id == "fit" for s in SECTIONS):
     FIT_BLOCKS = _s.blocks
 
 # ---------------------------------------------------------------- entries
+def _pyramid(sec):
+    """An entry's optional pyramid, from a fenced diagram block: a "title Text" line, then one
+    "Label | note" line per tier, top tier first. Returns (title, [(label, note), ...]) or None."""
+    found = sec.all("diagram")
+    if not found:
+        return None
+    title, tiers = "", []
+    for line in found[0][1]:
+        if line.startswith("title "):
+            title = line.removeprefix("title ").strip()
+        elif line.strip():
+            label, _, note = line.partition("|")
+            tiers.append((label.strip(), note.strip()))
+    return title, tiers
+
+
 ENTRIES = []
 for _s in (s for s in SECTIONS if s.id == "entry"):
     _fields, _marks = _s.tables()
@@ -218,6 +234,7 @@ for _s in (s for s in SECTIONS if s.id == "entry"):
         marks=[tuple(r) + ("",) * (3 - len(r)) for r in _marks[1]],
         marks_grey=_marks in _s.grey_tables(),
         confused=(_s.heads()[1].removeprefix("Confused with:").strip(), _s.paras()[0]),
+        pyramid=_pyramid(_s),
     ))
 
 # ---------------------------------------------------------------- unattended, closed loop, dark

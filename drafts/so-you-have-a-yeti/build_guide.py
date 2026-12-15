@@ -18,7 +18,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.fonts import addMapping
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph
-from reportlab.lib.colors import HexColor, white
+from reportlab.lib.colors import Color, HexColor, white
 
 # ---------- fonts: TeX Gyre Heros (Helvetica clone) converted CFF -> TrueType ----------
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -664,6 +664,8 @@ def entry(c, e, idx, ytop):
     y = row(c, "Identify by", e["identify"], y, style=SMALL, weight=1, color=INK)
     y = row(c, "What", bold_first(e["what"]), y, style=BODY)
     y = row(c, "So what", bold_first(e["sowhat"]), y, style=BODY)
+    if e.get("pyramid"):
+        y = pyramid(c, e["mono"], *e["pyramid"], y - 8) - 8
     y -= 6
     if e["marks_grey"]:
         y = on_grey(c, y, lambda c_, y_: marks_grid(c_, e["marks"], y_)) - 8
@@ -680,6 +682,47 @@ def entry(c, e, idx, ytop):
     return min(yl, yt)
 
 LABELG = ParagraphStyle("labelg", parent=LABEL, textColor=GREY)
+
+# A food pyramid inside an entry: tiers stacked top to bottom, widest at the base, in tints of
+# the entry's own colour (the top tier full strength), each tier's label and note beside it.
+PYR_W, PYR_TIER, PYR_LABEL_X = 112, 22, 12
+PYRAMID_BOX = None  # (x0, y0, x1, y1) of the last pyramid drawn, for build_docx.py
+
+def _tint(col, f):
+    """col mixed with white: f=1 is col, f=0 is white."""
+    return Color(1 - (1 - col.red) * f, 1 - (1 - col.green) * f, 1 - (1 - col.blue) * f)
+
+def pyramid(c, key, heading, tiers, ytop):
+    global PYRAMID_BOX
+    base, _, _ = colors(key)
+    c.setFont("Sans-Bold", 6.8); c.setFillColor(GREY); c.drawString(ML, ytop - 6, heading)
+    top = ytop - 14
+    n = len(tiers)
+    ax = ML + PYR_W / 2
+    lx = ML + PYR_W + PYR_LABEL_X
+    room = PW - MR - lx
+    for i, (label, note) in enumerate(tiers):
+        y1 = top - i * PYR_TIER
+        y0 = y1 - PYR_TIER
+        hw1, hw0 = PYR_W / 2 * i / n, PYR_W / 2 * (i + 1) / n
+        path = c.beginPath()
+        path.moveTo(ax - hw0, y0 + 0.7); path.lineTo(ax + hw0, y0 + 0.7)
+        path.lineTo(ax + hw1, y1 - 0.7); path.lineTo(ax - hw1, y1 - 0.7); path.close()
+        c.setFillColor(_tint(base, 1 - 0.22 * i)); c.drawPath(path, stroke=0, fill=1)
+        mid = (y0 + y1) / 2
+        ly = mid + (1 if note else -2.5)
+        c.setStrokeColor(HAIR); c.setLineWidth(0.4)
+        c.line(ax + (hw0 + hw1) / 2 + 3, ly + 2.5, lx - 4, ly + 2.5)
+        for text, font, size, col, yy in ((label, "Sans-Bold", 7.0, INK, ly),
+                                          (note, "Sans", 6.6, GREY, mid - 7.5)):
+            if not text:
+                continue
+            if pdfmetrics.stringWidth(text, font, size) > room:
+                PROBLEMS.append(f"pyramid: {text!r} is wider than {room:.0f} pt")
+            c.setFont(font, size); c.setFillColor(col); c.drawString(lx, yy, text)
+    bottom = top - n * PYR_TIER
+    PYRAMID_BOX = (ML - 2, bottom - 2, PW - MR + 2, ytop + 2)
+    return bottom
 
 def marks_grid(c, marks, y):
     """Field marks on a grey block, in three columns: each label over its short answer."""
@@ -795,6 +838,17 @@ def pack():
     return pages
 
 PAGES = pack()
+
+def figure_box(idx):
+    """The page number and box of entry idx's pyramid, as page_parts() lays the pages out."""
+    for k, parts in enumerate(PAGES):
+        y = PH - MT
+        for j, part in enumerate(parts):
+            ytop = y - (FLOW_GAP if j else 0)
+            y = draw_part(canvas.Canvas(io.BytesIO()), part, ytop)
+            if part == ("entry", idx):
+                return ENTRY_START + k, PYRAMID_BOX
+    raise KeyError(idx)
 ENTRY_PAGE = {part[1]: ENTRY_START + k for k, parts in enumerate(PAGES) for part in parts if part[0] == "entry"}
 
 def page_parts(c, parts, n):

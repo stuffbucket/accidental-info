@@ -73,6 +73,10 @@ Within a section:
   lines.
 - `##` headings are the subheads. In an entry, `## Field marks` comes before its table and
   `## Confused with: Bigfoot` names the thing it's confused with, followed by a paragraph.
+- An entry may add a fenced `diagram` block after its rows table: a `title Text` line, then
+  one `Label | note` line per tier, top tier first. `build_guide.py` draws it as a pyramid under
+  So what, in tints of the entry's colour, and `build_docx.py` places the same drawing from the
+  built PDF. The Food entry uses it for the yeti food pyramid.
 - Tables are pipe tables. The header rows (`Term`, `Question`, `Field`, `Source`) are only
   labels for whoever edits the file. A two-column table is printed as rows, label on the left,
   with a heavy rule over the first row and no rules between rows. A table with three or more

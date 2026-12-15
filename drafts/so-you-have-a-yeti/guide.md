@@ -8,7 +8,7 @@ cover_footer: friend@accidental.info · December 2026
 collection: Around the house
 collection_mark: triangle
 number: 04
-version: 0.3.0
+version: 0.4.0
 ---
 
 # What is a yeti? {#why}
@@ -18,7 +18,7 @@ A yeti is a big, hairy creature from the stories told in the Himalaya, the mount
 > [!WARNING]
 > If the yeti is wearing slippers and scowling at you, or wearing slippers with its tail tied around its waist like a belt, it isn’t a yeti. It’s a grown-up in a bathrobe.
 
-Explorers have searched the Himalaya for yetis since the 1950s, and nobody has proved one is real. So if you have one, you have something no scientist has. Look after it.
+Explorers have searched the Himalaya for yetis since the 1950s, and no scientist has ever caught one. So if you have one, you have something no scientist has. Look after it.
 
 > | Term | Meaning |
 > |---|---|
@@ -79,26 +79,34 @@ Bigfoot, also called Sasquatch, is a hairy creature from stories in western Nort
 
 ## Confused with: Snow
 
-Most yeti tracks were found high up in the snow, which is how yetis got called snowmen. The stories put their home in the forests lower down.
+Most yeti tracks were found high up in snow, which is how yetis got called snowmen. Their home is in the forests lower down.
 
 # Food {#entry num=03 mono=Fd}
 
 | Field | Text |
 |---|---|
 | Identify by | Whatever has gone missing from the fruit bowl. |
-| What | Food is what your yeti eats. Scientists think the yeti stories began with real bears, so feed your yeti like a Himalayan bear: plants, fruit, roots, nuts and insects. |
-| So what | Brown bears in the Himalaya eat mostly grass. A yeti with full cheeks has been eating, whatever it says. |
+| What | Food is what your yeti eats. Yetis share the mountains with Himalayan bears and eat much the same. |
+| So what | A yeti also takes a bite of whatever you’re interested in, to show it’s interested too. A comic with a bite out of it means your yeti likes comics. |
+
+```diagram
+title The yeti food pyramid
+Whatever you’re interested in | One bite, to show it’s interested too
+Insects and marmots |
+Fruit, roots and nuts |
+Grass and plants | Most of every meal
+```
 
 ## Field marks
 
 > | Field | Short answer |
 > |---|---|
 > | Needs | Grass, fruit and nuts |
-> | Watch for | Full cheeks |
+> | Watch for | Bites out of your things |
 
-## Confused with: Vegetable patch
+## Confused with: Not eating anything
 
-Asiatic black bears eat farm crops where wild food is scarce, so keep your yeti well fed.
+A yeti with full cheeks may tell you it isn’t eating anything. The cheeks say otherwise.
 
 # Fur {#entry num=04 mono=Fu}
 
@@ -113,11 +121,11 @@ Asiatic black bears eat farm crops where wild food is scarce, so keep your yeti 
 > | Field | Short answer |
 > |---|---|
 > | Needs | Brushing, outdoors |
-> | Watch for | Hair on the sofa |
+> | Watch for | Hair in your food |
 
 ## Confused with: Serow hair
 
-A serow is a wild goat-antelope of the Himalaya. Experts who studied a famous yeti scalp from a monastery in Nepal decided it was most likely made from serow skin.
+A serow is a wild goat-antelope of the Himalaya. Experts decided a famous yeti scalp from a monastery in Nepal was most likely made from serow skin.
 
 # Footprints {#entry num=05 mono=Fp}
 
@@ -142,10 +150,12 @@ A melted track has soft, blurred edges. Experts said the 1951 photo was too shar
 
 > | Question | Answer |
 > |---|---|
-> | What did the 2017 tests find? | Eight of the nine samples came from bears. The ninth, a tooth, came from a dog. |
-> | Do people in the Himalaya believe in yetis? | Many Sherpa people talk about yetis as an ordinary part of mountain life. |
+> | Is my yeti real? | Yes. Check your food for hair. |
+> | Why haven’t scientists found one? | The scientists tested the wrong samples. In 2017, eight of nine samples said to be from yetis came from bears, and one came from a dog. |
+> | Has anyone else met a yeti? | Many Sherpa people talk about yetis as an ordinary part of mountain life. |
+> | What if someone says yetis aren’t real? | Smile, and keep your yeti a secret. |
 
-None of those tests looked at your yeti.
+Your yeti is the best evidence anyone has found.
 
 # Sources {#sources}
 
