@@ -296,6 +296,12 @@ importers:
         specifier: workspace:*
         version: link:../../packages/pipeline
 
+  drafts/so-you-have-a-yeti:
+    devDependencies:
+      '@accidentalguide/pipeline':
+        specifier: workspace:*
+        version: link:../../packages/pipeline
+
   drafts/visual-studio-and-vs-code:
     devDependencies:
       '@accidentalguide/pipeline':
@@ -456,6 +462,9 @@ importers:
       '@accidentalguide/skills':
         specifier: workspace:*
         version: link:../drafts/skills
+      '@accidentalguide/so-you-have-a-yeti':
+        specifier: workspace:*
+        version: link:../drafts/so-you-have-a-yeti
       '@accidentalguide/software-factories':
         specifier: workspace:*
         version: link:../guides/software-factories
