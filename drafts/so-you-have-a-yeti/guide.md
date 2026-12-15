@@ -8,12 +8,12 @@ cover_footer: friend@accidental.info · December 2026
 collection: Around the house
 collection_mark: triangle
 number: 04
-version: 0.2.3
+version: 0.3.0
 ---
 
 # What is a yeti? {#why}
 
-A yeti is a big, hairy creature from the stories told in the Himalaya, the mountains of Nepal, Tibet and Bhutan. To many Sherpa people who live there, a yeti is part of the mountains, like any other animal. In the stories it’s about as tall as a grown-up and covered in coarse hair.
+A yeti is a big, hairy creature from the stories told in the Himalaya, the mountains of Nepal and Tibet. To many Sherpa people who live there, a yeti is part of the mountains, like any other animal. In the stories it’s about as tall as a grown-up and covered in coarse hair.
 
 > [!WARNING]
 > If the yeti is wearing slippers and scowling at you, or wearing slippers with its tail tied around its waist like a belt, it isn’t a yeti. It’s a grown-up in a bathrobe.
@@ -30,36 +30,37 @@ Explorers have searched the Himalaya for yetis since the 1950s, and nobody has p
 
 # How can I tell<br/>it’s a yeti? {#fit}
 
-Yetis are rare, so check before you tell anyone. The stories from the Himalaya agree on these.
+Yetis are rare, so check before you tell anyone. The stories from the Himalaya agree on what a yeti looks like.
 
-> | Check | What a yeti has |
-> |---|---|
-> | Height | About as tall as a grown-up, 150 to 165 centimetres. |
-> | Hair | Shaggy. The stories say reddish-brown or greyish-brown, so a white yeti is rarer still. |
-> | Feet | About 32 centimetres long and 18 centimetres wide. |
-> | Home | Mountain forests, 2,800 to 4,500 metres up. |
+> | Check | A yeti | Not a yeti |
+> |---|---|---|
+> | Size | About as tall as a grown-up | Small enough to sit on your lap |
+> | Hair | Shaggy, all over. The stories say brown, so a white one is rarer still | Only on top of its head |
+> | Feet | Bare, and longer than a school ruler | In slippers |
+> | Home | A mountain forest or a cave, up to half as high as Mount Everest | The sofa, near the TV remote |
+> | Kind | Dzu-teh, meh-teh or yeh-teh, from biggest to smallest | A bear |
 
 > [!WARNING]
-> Nepal’s rules from 1959 say a yeti may be photographed or caught alive, but never hurt. Photos go to Nepal’s government, and no news goes to the newspapers without its permission. Keep your yeti a secret.
+> In 1959, Nepal charged 5,000 rupees for a permit to look for a yeti. Anyone who found one could photograph it or catch it alive, but never hurt it, and nobody could tell the newspapers. Keep your yeti a secret.
 
 # Name {#entry num=01 mono=Nm}
 
 | Field | Text |
 |---|---|
-| Identify by | The word your yeti turns round for. |
-| What | A name is what you call your yeti. Yeti is the favourite Sherpa name, and in Tibet the same creature is mi-go, which means wild man. |
-| So what | In 1921 a garbled message from an Everest expedition turned a local name into abominable snowman. Pick your yeti a kinder one. |
+| Identify by | The word that makes your yeti look up from its snack. |
+| What | A name is what you call your yeti. Yeti is the favourite Sherpa name. In Tibet it’s mi-go, which means wild man, and other names include chemo, mheti and bharmando. |
+| So what | In 1921, a garbled message from an Everest expedition turned a local name into abominable snowman, which means disgusting snowman. Pick your yeti a kinder one. |
 
 ## Field marks
 
 > | Field | Short answer |
 > |---|---|
-> | Needs | A short, kind name |
-> | Watch for | Abominable snowman |
+> | Needs | A name it likes |
+> | Watch for | Being called disgusting |
 
 ## Confused with: Bigfoot
 
-Bigfoot, also called Sasquatch, is a hairy creature from stories in western North America. A yeti comes from the Himalaya, on the other side of the world.
+Bigfoot, also called Sasquatch, is a hairy creature from stories in western North America. A yeti comes from the other side of the world, so one that has never heard of Mount Everest may be a Bigfoot.
 
 # Den {#entry num=02 mono=Dn}
 
@@ -105,7 +106,7 @@ Asiatic black bears eat farm crops where wild food is scarce, so keep your yeti 
 |---|---|
 | Identify by | Coarse hair on the sofa, the stairs and you. |
 | What | Fur is your yeti’s coat. Scientists can test a hair to find out what animal it came from. |
-| So what | Brush your yeti outside. In 2017, scientists tested nine hair, skin, bone and tooth samples said to come from yetis. |
+| So what | Brush your yeti outside, and don’t hand the loose hair to a scientist. |
 
 ## Field marks
 
@@ -142,8 +143,7 @@ A melted track has soft, blurred edges. Experts said the 1951 photo was too shar
 > | Question | Answer |
 > |---|---|
 > | What did the 2017 tests find? | Eight of the nine samples came from bears. The ninth, a tooth, came from a dog. |
-> | Do people in the Himalaya believe in yetis? | Many Sherpa people talk about yetis as an ordinary part of mountain life. Some describe three kinds, from big to small. |
-> | Does anywhere protect yetis? | A district government website in Bhutan calls Sakteng Wildlife Sanctuary the only reserve in the world that protects the yeti’s home. |
+> | Do people in the Himalaya believe in yetis? | Many Sherpa people talk about yetis as an ordinary part of mountain life. |
 
 None of those tests looked at your yeti.
 
@@ -158,6 +158,5 @@ These public sources were checked in December 2026.
 | Osman Hill, Abominable Snowmen: The Present Position, Oryx | August 1961 | doi.org/10.1017/S0030605300001253 |
 | Pranavananda, The Abominable Snowman, The Alpine Journal | 1956 | www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20110-117%20Pranavananda%20Snowman.pdf |
 | US National Archives, Embassy Kathmandu despatch on yeti rules | November 1959 | www.archives.gov/files/historical-docs/doc-content/images/yeti-expedition-nepal-foreign-service-memo.pdf |
-| Trashigang Dzongkhag Administration, Sakteng | December 2026 | trashigang.gov.bt/gewogs/sakteng-2 |
 | International Association for Bear Research and Management, Asiatic black bear | December 2026 | www.bearbiology.org/the-eight-bear-species/ursus-thibetanus-asiatic-black-bear |
 | Nawaz and others, Diet of the brown bear in Himalaya, PLOS ONE | December 2019 | doi.org/10.1371/journal.pone.0225698 |
