@@ -1,0 +1,10 @@
+{
+  "name": "@accidentalguide/so-you-have-a-yeti",
+  "private": true,
+  "scripts": {
+    "build": "../../.venv/bin/python ../../packages/pipeline/guide.py ."
+  },
+  "devDependencies": {
+    "@accidentalguide/pipeline": "workspace:*"
+  }
+}
