@@ -8,12 +8,12 @@ cover_footer: friend@accidental.info · December 2026
 collection: Around the house
 collection_mark: triangle
 number: 04
-version: 0.1.0
+version: 0.2.0
 ---
 
 # What is a yeti? {#why}
 
-A yeti is a big, hairy creature from the stories told in the Himalaya, the mountains of Nepal, Tibet and Bhutan. In the stories it’s about as tall as a grown-up, with short, coarse hair. To many Sherpa people who live there, a yeti is part of the mountains, like any other animal.
+A yeti is a big, hairy creature from the stories told in the Himalaya, the mountains of Nepal, Tibet and Bhutan. In the stories it’s about as tall as a grown-up and covered in coarse hair. To many Sherpa people who live there, a yeti is part of the mountains, like any other animal.
 
 Explorers have searched the Himalaya for yetis since the 1950s, and nobody has proved one is real. So if you have one, you have something no scientist has. Look after it.
 
@@ -32,7 +32,7 @@ Yetis are rare, so check before you tell anyone. The stories from the Himalaya a
 > | Check | What a yeti has |
 > |---|---|
 > | Height | About as tall as a grown-up, 150 to 165 centimetres. |
-> | Hair | Short and coarse, reddish-brown or greyish-brown. |
+> | Hair | Shaggy. The stories say reddish-brown or greyish-brown, so a white yeti is rarer still. |
 > | Feet | About 32 centimetres long and 18 centimetres wide. |
 > | Home | Mountain forests, 2,800 to 4,500 metres up. |
 
@@ -62,9 +62,9 @@ Bigfoot, also called Sasquatch, is a hairy creature from stories in western Nort
 
 | Field | Text |
 |---|---|
-| Identify by | The coolest, quietest corner you have. |
+| Identify by | A cave, or the coolest corner you have. |
 | What | A den is the cool, quiet place where your yeti sleeps. In the stories, yetis live in mountain forests, lower down than the snow. |
-| So what | A shady corner with a blanket suits a yeti. |
+| So what | A cave suits a yeti. One of the bones scientists tested in 2017 came from a cave on the Tibetan Plateau. |
 
 ## Field marks
 
@@ -82,25 +82,25 @@ Most yeti tracks were found high up in the snow, which is how yetis got called s
 | Field | Text |
 |---|---|
 | Identify by | Whatever has gone missing from the fruit bowl. |
-| What | Food is what your yeti eats. Scientists think the yeti stories began with real bears, so feed your yeti like a Himalayan bear: mostly plants, with fruit, roots, nuts and insects. |
-| So what | Brown bears in the Himalaya eat more than 50 kinds of plant, mostly grass. Expect the lawn to get shorter. |
+| What | Food is what your yeti eats. Scientists think the yeti stories began with real bears, so feed your yeti like a Himalayan bear: plants, fruit, roots, nuts and insects. |
+| So what | Brown bears in the Himalaya eat mostly grass. A yeti with full cheeks has been eating, whatever it says. |
 
 ## Field marks
 
 > | Field | Short answer |
 > |---|---|
-> | Needs | Grass, fruit, nuts and roots |
-> | Watch for | An empty fruit bowl |
+> | Needs | Grass, fruit and nuts |
+> | Watch for | Full cheeks |
 
 ## Confused with: Vegetable patch
 
-A vegetable patch is food for people. Asiatic black bears eat farm crops where wild food is scarce, so keep your yeti well fed.
+Asiatic black bears eat farm crops where wild food is scarce, so keep your yeti well fed.
 
 # Fur {#entry num=04 mono=Fu}
 
 | Field | Text |
 |---|---|
-| Identify by | Short, coarse hair on the sofa, the stairs and you. |
+| Identify by | Coarse hair on the sofa, the stairs and you. |
 | What | Fur is your yeti’s coat. Scientists can test a hair to find out what animal it came from. |
 | So what | Brush your yeti outside. In 2017, scientists tested nine hair, skin, bone and tooth samples said to come from yetis. |
 
