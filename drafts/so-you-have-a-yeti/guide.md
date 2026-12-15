@@ -8,7 +8,7 @@ cover_footer: friend@accidental.info · December 2026
 collection: Around the house
 collection_mark: triangle
 number: 04
-version: 0.2.1
+version: 0.2.2
 ---
 
 # What is a yeti? {#why}
@@ -26,7 +26,7 @@ Explorers have searched the Himalaya for yetis since the 1950s, and nobody has p
 > | Footprints | The big, wide tracks your yeti leaves behind. |
 
 > [!WARNING]
-> If the yeti is scowling at you and wearing slippers, it isn’t a yeti. It’s a grown-up in a bathrobe.
+> If the yeti is wearing slippers and scowling at you, or wearing slippers with its tail tied around its waist like a belt, it isn’t a yeti. It’s a grown-up in a bathrobe.
 
 # How can I tell<br/>it’s a yeti? {#fit}
 
