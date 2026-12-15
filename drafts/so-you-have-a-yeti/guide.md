@@ -8,12 +8,15 @@ cover_footer: friend@accidental.info · December 2026
 collection: Around the house
 collection_mark: triangle
 number: 04
-version: 0.2.2
+version: 0.2.3
 ---
 
 # What is a yeti? {#why}
 
-A yeti is a big, hairy creature from the stories told in the Himalaya, the mountains of Nepal, Tibet and Bhutan. In the stories it’s about as tall as a grown-up and covered in coarse hair. To many Sherpa people who live there, a yeti is part of the mountains, like any other animal.
+A yeti is a big, hairy creature from the stories told in the Himalaya, the mountains of Nepal, Tibet and Bhutan. To many Sherpa people who live there, a yeti is part of the mountains, like any other animal. In the stories it’s about as tall as a grown-up and covered in coarse hair.
+
+> [!WARNING]
+> If the yeti is wearing slippers and scowling at you, or wearing slippers with its tail tied around its waist like a belt, it isn’t a yeti. It’s a grown-up in a bathrobe.
 
 Explorers have searched the Himalaya for yetis since the 1950s, and nobody has proved one is real. So if you have one, you have something no scientist has. Look after it.
 
@@ -24,9 +27,6 @@ Explorers have searched the Himalaya for yetis since the 1950s, and nobody has p
 > | Food | What your yeti eats. Think like a mountain bear. |
 > | Fur | Your yeti’s shaggy coat, which gets on everything. |
 > | Footprints | The big, wide tracks your yeti leaves behind. |
-
-> [!WARNING]
-> If the yeti is wearing slippers and scowling at you, or wearing slippers with its tail tied around its waist like a belt, it isn’t a yeti. It’s a grown-up in a bathrobe.
 
 # How can I tell<br/>it’s a yeti? {#fit}
 
