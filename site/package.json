@@ -48,6 +48,7 @@
     "@accidentalguide/pipeline": "workspace:*",
     "@accidentalguide/plugins-and-marketplaces": "workspace:*",
     "@accidentalguide/skills": "workspace:*",
+    "@accidentalguide/so-you-have-a-yeti": "workspace:*",
     "@accidentalguide/software-factories": "workspace:*",
     "@accidentalguide/specs-and-reviews": "workspace:*",
     "@accidentalguide/visual-studio-and-vs-code": "workspace:*"
